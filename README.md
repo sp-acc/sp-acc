@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Srdjan
 
-**Senior Frontend Developer** — stretching into full-stack engineering and AI-powered workflows & automations.
+**Senior Frontend Developer** — stretching into full-stack with focus on AI-native engineering, workflows & automations.
 
 This is my **sandbox** — the place I experiment, learn, and build in public. My day job is senior frontend engineering, focused on modern frontend foundations and AEM (Adobe Experience Manager) build tooling. Here I go past the browser, into the parts of the stack I want to master next.
 
